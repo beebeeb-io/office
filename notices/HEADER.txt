@@ -88,6 +88,6 @@ The other fonts LibreOffice bundles are listed in Appendix F.
 5. Beebeeb's own scripts
 ------------------------
 bb-office-api.js and bridge/bb-office-worker.js are Beebeeb's own code,
-Copyright (C) 2026 Initlabs B.V., licensed under the GNU Affero General Public
+Copyright (C) 2026 - 2027 Initlabs B.V., licensed under the GNU Affero General Public
 License, version 3 or later. Source and full license text:
 https://github.com/beebeeb-io/office (bridge/, LICENSE).
